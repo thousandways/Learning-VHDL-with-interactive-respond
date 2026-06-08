@@ -1,0 +1,6 @@
+{
+  "name": "VHDL FPGA Playground",
+  "description": "An interactive learning platform and simulator for VHDL on FPGA platforms, containing step-by-step guides, real-time visual hardware simulators, and AI-powered architectural design feedback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
